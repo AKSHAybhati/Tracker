@@ -1,0 +1,63 @@
+.AddExpense_card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.topbar{
+    display: flex;
+    justify-content: space-between;
+}
+.topbar i{
+    cursor: pointer;
+    font-size: 20px;
+}
+.title_input{
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.category_select{
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.title_section{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}.category_section{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.amount_section{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.amount_input{
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.expense_button{
+    background-color: #61c1a6;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+    margin-top: 20px;
+}
+@media (max-width: 450px){
+    .AddExpense_card{
+        width: 300px;
+    }
+}

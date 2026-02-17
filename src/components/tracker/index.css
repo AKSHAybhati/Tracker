@@ -1,0 +1,342 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.mainComponent {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f5f4f5;
+}
+.navbarComponent {
+  display: flex;
+  align-items: center;
+  padding: 20px 20px;
+  border-bottom: 1px solid rgb(219, 217, 217);
+  width: 100vw;
+  background-color: white;
+}
+.headerimage {
+  font-size: 1.1rem;
+  padding: 10px;
+  background-color: #61c1a6;
+  border-radius: 10px;
+  margin-right: 1rem;
+}
+.titlehead {
+  font-size: 1.5rem;
+  font-family: sans-serif;
+  font-weight: 600;
+}
+.description {
+  font-size: 1rem;
+  font-family: sans-serif;
+  opacity: 0.6;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1rem;
+}
+.cardFirst {
+  width: 470px;
+  height: 110px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 18px;
+  border: 1px solid rgb(219, 217, 217);
+  background-color: white;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+.icon {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  color: rgb(21, 179, 179);
+  background-color: rgb(223, 248, 248);
+  margin: 2rem;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.spent {
+  opacity: 0.6;
+}
+.spentPrice {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.cardSecond {
+  width: 470px;
+  height: 110px;
+  display: flex;
+  border-radius: 18px;
+  border: 1px solid rgb(219, 217, 217);
+  background-color: white;
+  justify-content: space-between;
+}
+.dollarIcon {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  color: #452c41;
+  background-color: #d0cbcf;
+  margin: 2rem;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.cardThird {
+  width: 470px;
+  height: 110px;
+  display: flex;
+  border-radius: 18px;
+  border: 1px solid rgb(219, 217, 217);
+  background-color: white;
+  justify-content: space-between;
+}
+.calenderIcon {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  color: rgb(21, 179, 179);
+  background-color: rgb(223, 248, 248);
+  margin: 2rem;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.expenseSection {
+  display: flex;
+  flex: 1;
+}
+.addExpense_section {
+  display: flex;
+  flex-direction: column;
+  width: 60%;
+  margin: 0 0 0 1rem;
+}
+.headingExpenses {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.expense_heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.add_expenseButton {
+  background-color: #61c1a6;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+.chart {
+  width: 250px;
+  height: 300px;
+}
+.chartContainer{
+  display: flex;
+  justify-content: center;
+}
+.chart_expenses {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  border: 1px solid rgb(181, 180, 180);
+  border-radius: 20px;
+  background-color: white;
+  padding: 10px;
+  margin: 0 2rem;
+}
+.chart_heading {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.types_expense {
+  display: flex;
+  gap: 1rem;
+  font-size: 1rem;
+  margin: 0 0.5rem;
+}
+.type {
+  background-color: rgb(229, 234, 233);
+  padding: 8px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.type:hover {
+  background-color: rgb(200, 220, 215);
+}
+.type.active {
+  background-color: #61c1a6;
+  color: white;
+  font-weight: 600;
+}
+.chartValues_container{
+  display: flex;
+  justify-content: space-between;
+}
+.expenseList {
+  margin: 1rem 0.5rem 0 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.expense_leftSide {
+  display: flex;
+  flex-direction: column;
+}
+.expenseRight_side {
+  display: flex;
+  gap: 1rem;
+}
+.deleteButton {
+  opacity: 0.6;
+}
+.price {
+  font-weight: 700;
+}
+.expense {
+  font-weight: 700;
+}
+.date_utility {
+  opacity: 0.6;
+}
+.colorandCategory {
+  display: flex;
+  justify-content: space-between;
+}
+.color {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #61c1a6;
+  margin-right: 10px;
+}
+.expenseType {
+  display: flex;
+  justify-content: space-between;
+}
+.expenseType_container{
+  display: flex;
+  justify-content: space-between;
+}
+.expenseItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid rgb(159, 158, 158);
+  padding: 10px;
+  border-radius: 15px;
+  background-color: #fff;
+  margin-bottom: 10px;
+}
+.shoppingCategory{
+  display: flex;
+  justify-content: space-between;
+}
+.no_expense {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  color: #666;
+  font-style: italic;
+}
+.no_expenses{
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  color: #666;
+  font-style: italic;
+}
+.deleteButton:hover {
+  opacity: 1;
+  cursor: pointer;
+  color: red;
+}
+@media (max-width: 1300px) {
+  .types_expense {
+    font-size: 0.8rem;
+  }
+  .secondaryComponent{
+    width: 100vw;
+  }
+  .types_expense{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 0.rem
+  }
+}
+@media (max-width: 1025px) {
+  *{
+    font-size: 1rem;
+  }
+  .mainComponent{
+    height: 100%;
+  }
+  .expenseSection{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    margin: 0 1rem;
+  }
+  .addExpense_section{
+    width: 100%;
+    margin: 0;
+  }
+  .chart_expenses{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 0 2rem;
+  }
+  .type{
+    padding: 6px;
+  }
+}
+@media (max-width: 768px) {
+  .cards{
+    display: flex;
+    flex-direction: column;
+  }
+  .cardFirst, .cardSecond, .cardThird{
+    width: 100%;
+    height: 80px;
+  }
+  .cards{
+    gap: 0.5rem;
+  }
+  .type{
+    padding: 2px;
+  }
+  .types_expense{
+    font-size: 0.3rem;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 0.rem
+  }
+}
+@media (max-width: 425px) {
+  .headingExpenses{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
